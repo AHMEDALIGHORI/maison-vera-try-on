@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="1200" height="220" role="img" aria-label="Try-On Architecture Pipeline">
+  <defs>
+    <style>
+      .serif { font-family: Georgia, serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .pulse-dot { animation: travel 4.2s linear infinite; }
+      @keyframes travel {
+        0% { transform: translateX(0px); opacity: 0; }
+        8% { opacity: 1; }
+        92% { opacity: 1; }
+        100% { transform: translateX(910px); opacity: 0; }
+      }
+    </style>
+  </defs>
+
+  <rect width="1200" height="220" rx="16" fill="#FAFAF7" stroke="#0E0E0E" stroke-opacity="0.12"/>
+
+  <!-- Architectural Connecting Track -->
+  <line x1="145" y1="110" x2="1055" y2="110" stroke="#0E0E0E" stroke-opacity="0.18" stroke-width="1.2" stroke-dasharray="4 5"/>
+  <circle cx="145" cy="110" r="4.5" fill="#388EFF" class="pulse-dot"/>
+
+  <!-- Stage 01 -->
+  <g transform="translate(36, 40)">
+    <rect width="248" height="140" rx="14" fill="#FFFFFF" stroke="#0E0E0E" stroke-opacity="0.12"/>
+    <text x="20" y="30" class="mono" font-size="10" letter-spacing="2" fill="#388EFF">01 / STUDIO CAPTURE</text>
+    <text x="20" y="64" class="serif" font-size="22" fill="#0E0E0E">Google Flow AI</text>
+    <text x="20" y="92" class="mono" font-size="11" fill="#6E6B65">1 Base Model · 6 Bags</text>
+    <text x="20" y="112" class="mono" font-size="11" fill="#6E6B65">6 Try-On Looks · Veo 3.1</text>
+  </g>
+
+  <!-- Stage 02 -->
+  <g transform="translate(328, 40)">
+    <rect width="248" height="140" rx="14" fill="#FFFFFF" stroke="#0E0E0E" stroke-opacity="0.12"/>
+    <text x="20" y="30" class="mono" font-size="10" letter-spacing="2" fill="#388EFF">02 / CUTOUT PIPELINE</text>
+    <text x="20" y="64" class="serif" font-size="22" fill="#0E0E0E">Sharp 9:16 Alpha</text>
+    <text x="20" y="92" class="mono" font-size="11" fill="#6E6B65">Flood-fill + Edge De-fringe</text>
+    <text x="20" y="112" class="mono" font-size="11" fill="#6E6B65">Auto (x,y) Hotspot Math</text>
+  </g>
+
+  <!-- Stage 03 -->
+  <g transform="translate(620, 40)">
+    <rect width="248" height="140" rx="14" fill="#FFFFFF" stroke="#0E0E0E" stroke-opacity="0.12"/>
+    <text x="20" y="30" class="mono" font-size="10" letter-spacing="2" fill="#388EFF">03 / KINETIC THROW</text>
+    <text x="20" y="64" class="serif" font-size="22" fill="#0E0E0E">Belt &amp; Arc Flight</text>
+    <text x="20" y="92" class="mono" font-size="11" fill="#6E6B65">16-Card Diagonal Belt</text>
+    <text x="20" y="112" class="mono" font-size="11" fill="#6E6B65">WAAPI Multiply Arc</text>
+  </g>
+
+  <!-- Stage 04 -->
+  <g transform="translate(912, 40)">
+    <rect width="252" height="140" rx="14" fill="#0E0E0E"/>
+    <text x="20" y="30" class="mono" font-size="10" letter-spacing="2" fill="#388EFF">04 / GPU RENDER</text>
+    <text x="20" y="64" class="serif" font-size="22" fill="#FAFAF7">WebGL Cloth Ripple</text>
+    <text x="20" y="92" class="mono" font-size="11" fill="#A8A39B">4-Octave fbm + Push/Pull</text>
+    <text x="20" y="112" class="mono" font-size="11" fill="#A8A39B">Spotlight + Day/Night Grade</text>
+  </g>
+</svg>

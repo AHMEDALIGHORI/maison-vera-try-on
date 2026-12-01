@@ -1,0 +1,30 @@
+{
+  "generatedAt": "2026-12-01T23:34:16.816Z",
+  "hotspots": {
+    "noir-chain": {
+      "x": 0.3574,
+      "y": 0.6662
+    },
+    "oxblood-tote": {
+      "x": 0.2096,
+      "y": 0.8871
+    },
+    "ivory-baguette": {
+      "x": 0.2658,
+      "y": 0.4772
+    },
+    "cognac-saddle": {
+      "x": 0.3655,
+      "y": 0.6515
+    },
+    "silver-bucket": {
+      "x": 0.3585,
+      "y": 0.5367
+    },
+    "emerald-box": {
+      "x": 0.2543,
+      "y": 0.8579
+    }
+  },
+  "hasVideo": true
+}

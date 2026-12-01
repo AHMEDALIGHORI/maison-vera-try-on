@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="MAISON VERA — One Model. Every Bag.">
+  <defs>
+    <linearGradient id="paperBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FAFAF7"/>
+      <stop offset="100%" stop-color="#F1EDE4"/>
+    </linearGradient>
+    <linearGradient id="cobaltSweep" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#388EFF" stop-opacity="0"/>
+      <stop offset="48%" stop-color="#388EFF" stop-opacity="0.85"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="1"/>
+      <stop offset="52%" stop-color="#388EFF" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#388EFF" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="frameClip">
+      <rect x="24" y="24" width="1152" height="372" rx="14"/>
+    </clipPath>
+    <style>
+      .serif { font-family: Georgia, 'Times New Roman', serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+
+      .ripple-ring {
+        transform-origin: 960px 230px;
+        animation: expandRipple 5.2s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+      }
+      .ripple-ring-2 {
+        transform-origin: 960px 230px;
+        animation: expandRipple 5.2s cubic-bezier(0.22, 1, 0.36, 1) 1.3s infinite;
+      }
+      .ripple-ring-3 {
+        transform-origin: 960px 230px;
+        animation: expandRipple 5.2s cubic-bezier(0.22, 1, 0.36, 1) 2.6s infinite;
+      }
+      @keyframes expandRipple {
+        0% { transform: scale(0.18); opacity: 0.9; }
+        70% { opacity: 0.25; }
+        100% { transform: scale(2.5); opacity: 0; }
+      }
+
+      .scan-sweep {
+        animation: sweepLine 6.4s ease-in-out infinite;
+      }
+      @keyframes sweepLine {
+        0% { transform: translateX(-260px); opacity: 0; }
+        15% { opacity: 0.7; }
+        85% { opacity: 0.7; }
+        100% { transform: translateX(1260px); opacity: 0; }
+      }
+
+      .float-bag {
+        animation: bagArc 4.8s ease-in-out infinite;
+      }
+      @keyframes bagArc {
+        0%, 100% { transform: translateY(0px) rotate(-2deg); }
+        50% { transform: translateY(-9px) rotate(2deg); }
+      }
+    </style>
+  </defs>
+
+  <!-- Warm Alabaster Paper Canvas -->
+  <rect width="1200" height="420" fill="url(#paperBg)" rx="18"/>
+  <rect x="24" y="24" width="1152" height="372" rx="14" fill="none" stroke="#0E0E0E" stroke-opacity="0.14" stroke-width="1.2"/>
+
+  <!-- Top Editorial Folio Bar -->
+  <line x1="24" y1="74" x2="1176" y2="74" stroke="#0E0E0E" stroke-opacity="0.1" stroke-width="1"/>
+  <text x="54" y="55" class="mono" font-size="11" letter-spacing="3.2" fill="#6E6B65">ISSUE NO. 09 — AUTUMN / WINTER VIRTUAL ATELIER</text>
+  <text x="1146" y="55" text-anchor="end" class="mono" font-size="11" letter-spacing="2.8" fill="#0E0E0E">MILAN · PARIS · TOKYO · MUMBAI · NEW YORK</text>
+
+  <!-- Subtle Animated Cloth-Ripple Geometry on Right Side -->
+  <g clip-path="url(#frameClip)">
+    <circle cx="960" cy="230" r="110" fill="none" stroke="#388EFF" stroke-width="1.6" stroke-dasharray="4 6" class="ripple-ring"/>
+    <circle cx="960" cy="230" r="110" fill="none" stroke="#0E0E0E" stroke-opacity="0.22" stroke-width="1" class="ripple-ring-2"/>
+    <circle cx="960" cy="230" r="110" fill="none" stroke="#388EFF" stroke-width="1.2" class="ripple-ring-3"/>
+
+    <!-- Minimalist Architectural Bag Silhouette Card -->
+    <g class="float-bag">
+      <rect x="875" y="138" width="170" height="184" rx="14" fill="#FFFFFF" stroke="#0E0E0E" stroke-opacity="0.12"/>
+      <!-- Minimalist line-art bag glyph -->
+      <path d="M936 186 C936 160, 984 160, 984 186" fill="none" stroke="#0E0E0E" stroke-width="2"/>
+      <rect x="912" y="186" width="96" height="76" rx="10" fill="#141416"/>
+      <line x1="932" y1="186" x2="932" y2="262" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="1"/>
+      <line x1="952" y1="186" x2="952" y2="262" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="1"/>
+      <line x1="972" y1="186" x2="972" y2="262" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="1"/>
+      <line x1="992" y1="186" x2="992" y2="262" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="1"/>
+      <rect x="953" y="214" width="14" height="10" rx="2" fill="#E8C36C"/>
+      <text x="960" y="294" text-anchor="middle" class="mono" font-size="9.5" letter-spacing="2" fill="#6E6B65">HOTSPOT (0.36, 0.67)</text>
+    </g>
+
+    <!-- Cobalt WebGL Scanline Sweep -->
+    <rect x="0" y="75" width="140" height="320" fill="url(#cobaltSweep)" opacity="0.22" class="scan-sweep"/>
+  </g>
+
+  <!-- Main Swiss-Editorial Masthead Typography -->
+  <text x="54" y="134" class="serif" font-size="22" letter-spacing="6" fill="#0E0E0E" font-weight="600">MAISON VÉRA<tspan fill="#388EFF">.</tspan></text>
+
+  <text x="52" y="224" class="serif" font-size="82" fill="#0E0E0E" letter-spacing="-2">One model.</text>
+  <text x="52" y="302" class="serif" font-size="82" font-style="italic" fill="#5E5A53" letter-spacing="-2">Every bag.</text>
+
+  <!-- Bottom Editorial Index Strip -->
+  <line x1="24" y1="344" x2="1176" y2="344" stroke="#0E0E0E" stroke-opacity="0.1" stroke-width="1"/>
+  <text x="54" y="374" class="mono" font-size="11" letter-spacing="1.8" fill="#0E0E0E">ZERO-LIBRARY WEBGL FBM RIPPLE</text>
+  <text x="380" y="374" class="mono" font-size="11" letter-spacing="1.8" fill="#6E6B65">·</text>
+  <text x="404" y="374" class="mono" font-size="11" letter-spacing="1.8" fill="#0E0E0E">GOOGLE FLOW AI (14 ASSETS + VEO 3.1)</text>
+  <text x="760" y="374" class="mono" font-size="11" letter-spacing="1.8" fill="#6E6B65">·</text>
+  <text x="784" y="374" class="mono" font-size="11" letter-spacing="1.8" fill="#0E0E0E">REACT 18 + VITE 6 + SHARP</text>
+</svg>
